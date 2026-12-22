@@ -1,17 +1,17 @@
 # Brat Burger & Steakhouse
 
-> Hamburgueria artesanal e steakhouse em São Caetano do Sul (SP) especializada em hambúrgueres de cortes nobres 100% puros sem blends, cozinha preparada do zero, sobremesas autorais e alta hospitalidade em taças de cristal.
+> Hamburgueria artesanal e steakhouse em São Caetano do Sul (SP) especializada em hambúrgueres de cortes bovinos 100% puros (Zero Blends), cozinha preparada do zero, sobremesas autorais, carta de vinhos e alta hospitalidade em taças de cristal.
 
 ## Informações Oficiais
 - **Nome:** Brat Burger & Steakhouse (também conhecida como Brat Burger ou Brat Steakhouse)
-- **Endereço:** Rua Amazonas, 1652 — Cerâmica, São Caetano do Sul, SP, CEP 09540-202, Brasil
-- **WhatsApp / Reservas:** +55 11 97788-9397 (https://wa.me/5511977889397)
-- **Site oficial:** https://bratburguer.com/
-- **Instagram:** https://instagram.com/bratburgersaocaetano
-- **Google Maps:** https://maps.google.com/?q=Brat+Burger,+Rua+Amazonas,+1652+-+S%C3%A3o+Caetano+do+Sul,+SP
+- **Endereço:** Rua Amazonas, 1652, Cerâmica, São Caetano do Sul, SP, CEP 09540-202, Brasil
+- **WhatsApp e Reservas:** [+55 11 97788-9397](https://wa.me/5511977889397)
+- **Site oficial:** [bratburguer.com](https://bratburguer.com/)
+- **Instagram:** [@bratburgersaocaetano](https://instagram.com/bratburgersaocaetano)
+- **Localização:** [Ver no Google Maps](https://maps.google.com/?q=Brat+Burger,+Rua+Amazonas,+1652+-+S%C3%A3o+Caetano+do+Sul,+SP)
 - **Avaliação:** 4.9 estrelas no Google (+350 avaliações)
-- **Reconhecimento:** Bicampeã Melhores do Ano (2024/2025 e 2025/2026 — Votação Popular Web)
-- **Faixa de preço:** $$ (médio-alto)
+- **Reconhecimento:** Bicampeã Melhores do Ano (2024/2025 e 2025/2026, Votação Popular Web)
+- **Faixa de preço:** $$ a $$$ (médio-alto / gastronomia autoral)
 
 ## Horário de Funcionamento
 - **Quarta e Quinta-feira:** 16h às 22h
@@ -19,24 +19,30 @@
 - **Domingo:** 18h às 22h
 - **Segunda e Terça-feira:** Fechado
 
-## Diferenciais da Casa
-- **Cortes 100% puros sem blends:** Hambúrgueres feitos exclusivamente de cortes bovinos selecionados (como peito bovino/brisket, alcatra e baby beef), sem misturas, restos, conservantes ou aditivos sintéticos.
+## Filosofia e Diferenciais da Casa
+- **Zero Blends (cortes 100% puros):** Hambúrgueres preparados exclusivamente com cortes bovinos selecionados de origem definida (como brisket/peito bovino, alcatra e baby beef), selados sob alta temperatura para máxima reação de Maillard, sem misturas, aparas, conservantes ou aditivos sintéticos.
 - **Cozinha feita do zero:** Molhos, chutneys, melts de queijo, sobremesas e milkshakes naturais (sem corantes artificiais) preparados internamente.
-- **Hospitalidade e ambiente:** Salão acolhedor com iluminação intimista, jardins e teto retrátil, ideal para dates, casais e encontros. Todas as bebidas (da água aos drinks autorais) são servidas em taças de cristal. Reservas incluem Welcome Drink.
-- **Sustentabilidade real:** Parceria com o Instituto Refloresta (100 árvores plantadas), equipamentos de cocção operando com 100% energia renovável, arquitetura biofílica (jardins externos e jardim vertical interno) e pioneirismo em entregas com bikes elétricas desde 2023.
+- **Hospitalidade e ambiente:** Salão intimista e sofisticado com iluminação acolhedora, jardins e teto retrátil. Todas as bebidas (da água aos drinks autorais e vinhos) são servidas em taças de cristal. Reservas incluem Welcome Drink.
+- **Sustentabilidade real:** Parceria com o Instituto Refloresta (100 árvores plantadas), equipamentos de cocção operando com 100% de energia renovável, arquitetura biofílica (jardins externos e jardim vertical interno) e pioneirismo em entregas com bikes elétricas desde 2023.
+
+## Ocasiões Ideais
+- **Dates e jantares a dois:** Ambiente intimista, taças de cristal, harmonização com vinhos e sobremesas servidas à mesa.
+- **Apreciadores de carne e gastronomia autoral:** Público exigente que busca corte puro sem blends no Grande ABC.
+- **Reuniões e eventos executivos:** Estrutura de Private Dining e Corporate Delivery para empresas, diretorias e confraternizações.
 
 ## Páginas Principais do Site
 - [Início](https://bratburguer.com/): Apresentação do salão em São Caetano do Sul, reservas com Welcome Drink, avaliações e localização.
 - [A Cozinha](https://bratburguer.com/cozinha.html): Vitrine em vídeo dos principais pratos, burgers, porções, sobremesas e milkshakes.
-- [Brat Corporate](https://bratburguer.com/corporate.html): Soluções empresariais — Private Dining (fechamento de salão para diretoria e confraternizações) e Corporate Delivery (catering e entregas programadas em grande volume no Grande ABC).
+- [Brat Corporate](https://bratburguer.com/corporate.html): Soluções empresariais com Private Dining (fechamento de salão para diretoria e confraternizações) e Corporate Delivery (catering e entregas programadas em grande volume no Grande ABC).
 - [Nossa História](https://bratburguer.com/historia.html): Trajetória desde julho de 2020, manifesto gastronômico, compromisso ambiental e liderança do fundador Arthur Henrique Cavalcante.
 
-## Destaques do Cardápio (A Cozinha)
+## Destaques do Cardápio (Valores de Referência)
+- **Brat Black Gruyère (R$ 75, exclusivo do salão):** Burger de assinatura da casa no pão com gergelim preto e branco, com opção de combo harmonizado com vinho tinto seco Merlot ou suave.
 - **Rei do Churrasco (R$ 72):** Tiras de baby beef grelhadas sob fogo forte, coroadas com melt de provolone artesanal no pão brioche selado na manteiga.
 - **Brat Parrillero (R$ 69):** Hambúrguer 100% brisket, chimichurri argentino, cheddar, tomate grelhado, cebola roxa e ovo frito no brioche tostado.
-- **Modo Explosão (R$ 58):** Hambúrguer 100% brisket, cheddar, bacon defumado e Catupiry empanado artesanal.
+- **Modo Brat Explosão (R$ 58):** Hambúrguer 100% brisket, cheddar, bacon defumado e Catupiry empanado artesanal.
 - **Brat Kimchi (R$ 55):** Hambúrguer 100% brisket, muçarela derretida, kimchi coreano, alface americana picada e maionese defumada no pão brioche com gergelim negro.
-- **Big Brat (R$ 49):** Releitura artesanal com pão macio, carne suculenta de corte nobre, queijo derretido e molho especial.
+- **Big Brat (R$ 49):** Releitura artesanal com pão macio, hambúrguer 100% corte puro selecionado, queijo derretido e molho especial.
 - **Brat Toscana (R$ 46):** Burger artesanal de linguiça toscana, queijo coalho chapeado, vinagrete fresco, alface crocante e molho verde da casa no brioche.
 - **Brat Brisket (R$ 44):** 100% peito bovino selecionado sem blends, cheddar derretido, chutney de cebola, alface americana, tomate fresco e molho do chef no brioche tostado.
 - **Brat Cheddar & Bacon (R$ 44):** Hambúrguer 100% brisket, cheddar derretido, chutney de cebola, bacon defumado em lâminas e cheddar cremoso.
@@ -46,5 +52,5 @@
 - **Milkshakes Brat (a partir de R$ 35):** Feitos sem corantes artificiais nos sabores Oreo, Morango de Verdade, Doce de Leite, Pistacchio, Chocolate e Ovomaltine.
 
 ## Serviços Corporativos (Brat Corporate)
-- **Private Dining & Eventos:** Fechamento de salão climatizado com teto retrátil, taças de cristal, cardápio alinhado previamente e atendimento dedicado.
+- **Private Dining e Eventos:** Fechamento de salão climatizado com teto retrátil, taças de cristal, cardápio alinhado previamente e atendimento dedicado.
 - **Corporate Delivery:** Logística estruturada para grandes volumes simultâneos em reuniões, plantões e ações de RH em São Caetano do Sul e Grande ABC.
