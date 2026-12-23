@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>A Cozinha | Brat Burger &amp; Steakhouse</title>
-  <meta name="description" content="Explore a cozinha da Brat Burger &amp; Steakhouse em vídeo: Rei do Churrasco, Brat Brisket 100% peito bovino, Brat Toscana, Brat Kimchi, Matilda Cake e milkshakes naturais em São Caetano do Sul.">
+  <meta name="description" content="Vitrine em vídeo da Brat Burger &amp; Steakhouse: Rei do Churrasco, Black Gruyère, Cheeseburger Duplo, Brat Fish, Matilda Cake e milkshakes em São Caetano.">
   <link rel="canonical" href="https://bratburguer.com/cozinha.html">
   <link rel="icon" type="image/png" href="b-icon.png">
   <link rel="preload" as="image" href="rei-poster.webp" fetchpriority="high">
@@ -65,6 +65,42 @@
             "offers": {
               "@type": "Offer",
               "price": "72.00",
+              "priceCurrency": "BRL",
+              "availability": "https://schema.org/InStock"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Black Gruyère",
+            "description": "200g de peito bovino puro sem blends recheados com 60g de Gruyère suíço no núcleo (260g selados na chapa de ferro, mais de 60g de proteína), emulsão de funghi porcini ao conhaque e picles artesanal de cebola roxa no brioche com gergelim preto e branco. Exclusivo do salão a partir de fevereiro.",
+            "image": "https://bratburguer.com/black-gruyere-poster.webp",
+            "offers": {
+              "@type": "Offer",
+              "price": "75.00",
+              "priceCurrency": "BRL",
+              "availability": "https://schema.org/PreOrder"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Cheeseburger Duplo",
+            "description": "Dois discos que somam 200g de peito bovino puro sem blends, cheddar derretido, cebola roxa picada e picles artesanal de pepino no brioche tostado. Mais de 50g de proteína.",
+            "image": "https://bratburguer.com/cheeseburger-poster.webp",
+            "offers": {
+              "@type": "Offer",
+              "price": "48.00",
+              "priceCurrency": "BRL",
+              "availability": "https://schema.org/InStock"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Brat Fish",
+            "description": "Filé de lombo de tilápia empanado na medida certa, queijo derretido, alface americana crocante e molho tártaro autoral com mostarda Dijon, molho inglês, picles e especiarias no brioche tostado. Cerca de 38g de proteína.",
+            "image": "https://bratburguer.com/fish-poster.webp",
+            "offers": {
+              "@type": "Offer",
+              "price": "57.00",
               "priceCurrency": "BRL",
               "availability": "https://schema.org/InStock"
             }
@@ -282,6 +318,17 @@
       position: absolute; inset: 0; z-index: 2;
       background: linear-gradient(to top, rgba(8,8,10,1) 0%, rgba(8,8,10,0.8) 25%, rgba(8,8,10,0.2) 65%, rgba(8,8,10,0.5) 100%);
     }
+
+    /* Faixa circulante EM BREVE */
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: brat-marquee 18s linear infinite;
+    }
+    @keyframes brat-marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
   </style>
 </head>
 <body class="antialiased selection:bg-amber-400 selection:text-black">
@@ -341,7 +388,123 @@
       </div>
     </section>
 
-    <!-- PRATO 2: MATILDA CAKE -->
+    <!-- PRATO 2 (FIXO EM 2º): BLACK GRUYÈRE -->
+    <section class="snap-section" data-id="blackgruyere" data-pin="2">
+      <video loop muted playsinline preload="none" poster="black-gruyere-poster.webp" class="cinematic-bg lazy-video">
+        <source data-src="black-gruyere.mp4" type="video/mp4">
+      </video>
+      <div class="dark-gradient"></div>
+
+      <!-- Faixa circulante EM BREVE • FEVEREIRO -->
+      <div class="absolute top-20 inset-x-0 z-30 overflow-hidden bg-amber-400/95 text-black py-1.5 border-y border-amber-300 shadow-[0_0_25px_rgba(250,183,20,0.35)] pointer-events-none">
+        <div class="marquee-track text-[10px] sm:text-xs font-black uppercase tracking-[0.3em] whitespace-nowrap">
+          <span class="px-6">EM BREVE • FEVEREIRO • EXCLUSIVO DO SALÃO • EM BREVE • FEVEREIRO • EXCLUSIVO DO SALÃO •</span>
+          <span class="px-6" aria-hidden="true">EM BREVE • FEVEREIRO • EXCLUSIVO DO SALÃO • EM BREVE • FEVEREIRO • EXCLUSIVO DO SALÃO •</span>
+        </div>
+      </div>
+      
+      <div class="absolute bottom-5 right-6 z-30 text-[9px] text-white/30 font-light tracking-widest uppercase">
+        <span class="view-count" data-target="blackgruyere">0</span> views
+      </div>
+      
+      <div class="relative z-10 w-full max-w-5xl mx-auto px-6 pb-28 sm:pb-32 flex flex-col gap-4">
+        <div>
+          <span class="inline-block border border-amber-500/50 bg-amber-500/20 text-amber-400 text-[9px] uppercase tracking-[0.3em] font-bold px-3 py-1 rounded-full mb-4 backdrop-blur-sm shadow-[0_0_15px_rgba(212,175,55,0.2)]">
+            Exclusivo do Salão • Fevereiro
+          </span>
+          <h2 class="text-5xl sm:text-7xl font-black text-white leading-[0.9] tracking-tighter drop-shadow-2xl">
+            BLACK<br>GRUYÈRE
+          </h2>
+        </div>
+        <p class="text-zinc-300 text-sm sm:text-base font-light max-w-md leading-relaxed drop-shadow-md">
+          200g de peito bovino puro, sem blends, recheados com 60g de Gruyère suíço no núcleo. São 260g selados na chapa de ferro, entregando mais de <strong class="text-white font-semibold">60g de proteína</strong> em cada burger. Finalizado com emulsão de funghi porcini ao conhaque e picles artesanal de cebola roxa no brioche com gergelim preto e branco.
+        </p>
+        <div class="flex flex-wrap items-center gap-4 mt-4">
+          <div class="text-xs sm:text-sm font-light text-zinc-300 drop-shadow-md tracking-wider">
+            <span class="font-semibold text-white">R$ 75</span>
+            <span class="mx-2 text-zinc-500">•</span>
+            <span>Combo (taça de vinho suave ou seco + onion rings ou fritas): <strong class="text-amber-400 font-semibold">R$ 99</strong></span>
+          </div>
+          <a href="https://wa.me/5511977889397?text=Olá%2C%20equipe%20Brat.%20Vi%20o%20Black%20Gruyère%20no%20site%20e%20quero%20entrar%20na%20Lista%20VIP%20para%20ser%20avisado%20em%20primeira%20mão%20no%20lançamento%20de%20fevereiro." target="_blank" rel="noopener noreferrer" onclick="fbq('track', 'Lead');" class="bg-amber-400 hover:bg-amber-300 text-black text-xs font-bold px-8 py-4 rounded-full uppercase tracking-widest transition transform hover:scale-105 shadow-[0_0_30px_rgba(212,175,55,0.4)]">
+            Entrar na Lista VIP
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRATO 3: CHEESEBURGER DUPLO -->
+    <section class="snap-section" data-id="cheeseburger">
+      <video loop muted playsinline preload="none" poster="cheeseburger-poster.webp" class="cinematic-bg lazy-video">
+        <source data-src="cheeseburger.mp4" type="video/mp4">
+      </video>
+      <div class="dark-gradient"></div>
+      
+      <div class="absolute bottom-5 right-6 z-30 text-[9px] text-white/30 font-light tracking-widest uppercase">
+        <span class="view-count" data-target="cheeseburger">0</span> views
+      </div>
+      
+      <div class="relative z-10 w-full max-w-5xl mx-auto px-6 pb-28 sm:pb-32 flex flex-col gap-4">
+        <div>
+          <span class="inline-block border border-amber-500/50 bg-amber-500/20 text-amber-400 text-[9px] uppercase tracking-[0.3em] font-bold px-3 py-1 rounded-full mb-4 backdrop-blur-sm shadow-[0_0_15px_rgba(212,175,55,0.2)]">
+            Alta Proteína
+          </span>
+          <h2 class="text-5xl sm:text-7xl font-black text-white leading-[0.9] tracking-tighter drop-shadow-2xl">
+            CHEESEBURGER<br>DUPLO
+          </h2>
+        </div>
+        <p class="text-zinc-300 text-sm sm:text-base font-light max-w-md leading-relaxed drop-shadow-md">
+          Dois discos que somam 200g de peito bovino puro, sem blends, cobertos com cheddar derretido, cebola roxa picada e picles artesanal de pepino no brioche tostado. Direto ao ponto, sem excessos e com mais de <strong class="text-white font-semibold">50g de proteína</strong>.
+        </p>
+        <div class="flex flex-wrap items-center gap-4 mt-4">
+          <div class="text-xs sm:text-sm font-light text-zinc-300 drop-shadow-md tracking-wider">
+            <span class="font-semibold text-white">R$ 48</span>
+            <span class="mx-2 text-zinc-500">•</span>
+            <span>Combo (fritas + Coca Zero): <strong class="text-amber-400 font-semibold">R$ 68</strong></span>
+          </div>
+          <a href="https://wa.me/5511977889397?text=Olá!%20A%20vitrine%20abriu%20o%20meu%20apetite.%20Quero%20pedir%20o%20Cheeseburger%20Duplo." target="_blank" rel="noopener noreferrer" onclick="fbq('track', 'Lead');" class="bg-amber-400 hover:bg-amber-300 text-black text-xs font-bold px-8 py-4 rounded-full uppercase tracking-widest transition transform hover:scale-105 shadow-[0_0_30px_rgba(212,175,55,0.4)]">
+            Pedir Agora
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRATO 4: BRAT FISH -->
+    <section class="snap-section" data-id="fish">
+      <video loop muted playsinline preload="none" poster="fish-poster.webp" class="cinematic-bg lazy-video">
+        <source data-src="fish.mp4" type="video/mp4">
+      </video>
+      <div class="dark-gradient"></div>
+      
+      <div class="absolute bottom-5 right-6 z-30 text-[9px] text-white/30 font-light tracking-widest uppercase">
+        <span class="view-count" data-target="fish">0</span> views
+      </div>
+      
+      <div class="relative z-10 w-full max-w-5xl mx-auto px-6 pb-28 sm:pb-32 flex flex-col gap-4">
+        <div>
+          <span class="inline-block border border-amber-500/50 bg-amber-500/20 text-amber-400 text-[9px] uppercase tracking-[0.3em] font-bold px-3 py-1 rounded-full mb-4 backdrop-blur-sm shadow-[0_0_15px_rgba(212,175,55,0.2)]">
+            O Frescor
+          </span>
+          <h2 class="text-5xl sm:text-7xl font-black text-white leading-[0.9] tracking-tighter drop-shadow-2xl">
+            BRAT<br>FISH
+          </h2>
+        </div>
+        <p class="text-zinc-300 text-sm sm:text-base font-light max-w-md leading-relaxed drop-shadow-md">
+          Filé de lombo de tilápia empanado na medida certa, queijo derretido, alface americana crocante e nosso molho tártaro autoral com mostarda Dijon, molho inglês, picles e especiarias no brioche tostado. Leve, marcante e com cerca de <strong class="text-white font-semibold">38g de proteína</strong>.
+        </p>
+        <div class="flex flex-wrap items-center gap-4 mt-4">
+          <div class="text-xs sm:text-sm font-light text-zinc-300 drop-shadow-md tracking-wider">
+            <span class="font-semibold text-white">R$ 57</span>
+            <span class="mx-2 text-zinc-500">•</span>
+            <span>Combo (fritas + Coca Zero): <strong class="text-amber-400 font-semibold">R$ 77</strong></span>
+          </div>
+          <a href="https://wa.me/5511977889397?text=Olá!%20A%20vitrine%20abriu%20o%20meu%20apetite.%20Quero%20pedir%20o%20Brat%20Fish." target="_blank" rel="noopener noreferrer" onclick="fbq('track', 'Lead');" class="bg-amber-400 hover:bg-amber-300 text-black text-xs font-bold px-8 py-4 rounded-full uppercase tracking-widest transition transform hover:scale-105 shadow-[0_0_30px_rgba(212,175,55,0.4)]">
+            Pedir Agora
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRATO 5: MATILDA CAKE -->
     <section class="snap-section" data-id="matilda">
       <video loop muted playsinline preload="none" poster="matilda-poster.webp" class="cinematic-bg lazy-video">
         <source data-src="matilda.mp4" type="video/mp4">
@@ -374,7 +537,7 @@
       </div>
     </section>
 
-    <!-- PRATO 3: BRAT EXPLOSÃO -->
+    <!-- PRATO 6: BRAT EXPLOSÃO -->
     <section class="snap-section" data-id="explosao">
       <video loop muted playsinline preload="none" poster="explosao-poster.webp" class="cinematic-bg lazy-video">
         <source data-src="explosao.mp4" type="video/mp4">
@@ -407,7 +570,7 @@
       </div>
     </section>
 
-    <!-- PRATO 4: CHEDDAR & BACON -->
+    <!-- PRATO 7: CHEDDAR & BACON -->
     <section class="snap-section" data-id="cheddar">
       <video loop muted playsinline preload="none" poster="batata-cheddar-poster.webp" class="cinematic-bg lazy-video">
         <source data-src="batata-cheddar.mp4" type="video/mp4">
@@ -440,7 +603,7 @@
       </div>
     </section>
 
-    <!-- PRATO 5: BIG BRAT -->
+    <!-- PRATO 8: BIG BRAT -->
     <section class="snap-section" data-id="bigbrat">
       <video loop muted playsinline preload="none" poster="big-brat-poster.webp" class="cinematic-bg lazy-video">
         <source data-src="big-brat.mp4" type="video/mp4">
@@ -473,7 +636,7 @@
       </div>
     </section>
 
-    <!-- PRATO 6: BRAT PARRILLERO -->
+    <!-- PRATO 9: BRAT PARRILLERO -->
     <section class="snap-section" data-id="parrillero">
       <video loop muted playsinline preload="none" poster="parrillero-poster.webp" class="cinematic-bg lazy-video">
         <source data-src="parrillero.mp4" type="video/mp4">
@@ -506,7 +669,7 @@
       </div>
     </section>
 
-    <!-- PRATO 7: BRAT CHEDDAR & BACON (Hambúrguer) -->
+    <!-- PRATO 10: BRAT CHEDDAR & BACON (Hambúrguer) -->
     <section class="snap-section" data-id="bratcheddar">
       <video loop muted playsinline preload="none" poster="brat-cheddar-bacon-poster.webp" class="cinematic-bg lazy-video">
         <source data-src="brat-cheddar-bacon.mp4" type="video/mp4">
@@ -539,7 +702,7 @@
       </div>
     </section>
 
-    <!-- PRATO 8: BRAT CHICKEN -->
+    <!-- PRATO 11: BRAT CHICKEN -->
     <section class="snap-section" data-id="bratchicken">
       <video loop muted playsinline preload="none" poster="brat-chicken-poster.webp" class="cinematic-bg lazy-video">
         <source data-src="brat-chicken.mp4" type="video/mp4">
@@ -572,7 +735,7 @@
       </div>
     </section>
 
-    <!-- PRATO 9: BRAT BRISKET -->
+    <!-- PRATO 12: BRAT BRISKET -->
     <section class="snap-section" data-id="brisket">
       <video loop muted playsinline preload="none" poster="brisket-poster.webp" class="cinematic-bg lazy-video">
         <source data-src="brisket.mp4" type="video/mp4">
@@ -605,7 +768,7 @@
       </div>
     </section>
 
-    <!-- PRATO 10: BRAT TOSCANA -->
+    <!-- PRATO 13: BRAT TOSCANA -->
     <section class="snap-section" data-id="toscana">
       <video loop muted playsinline preload="none" poster="toscana-poster.webp" class="cinematic-bg lazy-video">
         <source data-src="toscana.mp4" type="video/mp4">
@@ -638,7 +801,7 @@
       </div>
     </section>
 
-    <!-- PRATO 11: BRAT KIMCHI -->
+    <!-- PRATO 14: BRAT KIMCHI -->
     <section class="snap-section" data-id="kimchi">
       <video loop muted playsinline preload="none" poster="kimchi-poster.webp" class="cinematic-bg lazy-video">
         <source data-src="kimchi.mp4" type="video/mp4">
@@ -671,7 +834,7 @@
       </div>
     </section>
 
-    <!-- PRATO 12: MILKSHAKES -->
+    <!-- PRATO 15: MILKSHAKES -->
     <section class="snap-section" data-id="milkshakes">
       <video loop muted playsinline preload="none" poster="milkshakes-poster.webp" class="cinematic-bg lazy-video">
         <source data-src="milkshakes.mp4" type="video/mp4">
@@ -710,21 +873,29 @@
     document.addEventListener("DOMContentLoaded", () => {
       const container = document.getElementById("kitchen-container");
       const dotsContainer = document.getElementById("scroll-dots");
-      const sections = Array.from(container.querySelectorAll(".snap-section"));
+      const allSections = Array.from(container.querySelectorAll(".snap-section"));
 
       const defaultViews = {
-        rei: 50, matilda: 45, explosao: 40, cheddar: 35, bigbrat: 30,
-        parrillero: 25, bratcheddar: 20, bratchicken: 18, brisket: 16, toscana: 14, kimchi: 12, milkshakes: 10
+        rei: 50, blackgruyere: 48, matilda: 45, cheeseburger: 42, fish: 41, explosao: 40,
+        cheddar: 35, bigbrat: 30, parrillero: 25, bratcheddar: 20, bratchicken: 18,
+        brisket: 16, toscana: 14, kimchi: 12, milkshakes: 10
       };
 
       let savedViews = JSON.parse(localStorage.getItem("brat_kitchen_views")) || {};
       let views = { ...defaultViews, ...savedViews };
 
-      sections.sort((a, b) => {
+      // Mantém o Black Gruyère travado sempre em 2º lugar (índice 1)
+      const pinnedSecond = allSections.find(sec => sec.dataset.pin === "2");
+      const sortable = allSections.filter(sec => sec !== pinnedSecond);
+
+      sortable.sort((a, b) => {
         const idA = a.getAttribute("data-id");
         const idB = b.getAttribute("data-id");
         return (views[idB] || 0) - (views[idA] || 0);
       });
+
+      const sections = [...sortable];
+      if (pinnedSecond) sections.splice(1, 0, pinnedSecond);
 
       sections.forEach((sec, idx) => {
         container.appendChild(sec);
